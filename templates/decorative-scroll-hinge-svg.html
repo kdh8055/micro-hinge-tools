@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="hgCeyUtpAJscBs4iMAGOwGsks7_qC5PuYllgiBPliyA" />
+  <title>Free Decorative Scroll Living Hinge SVG</title>
+  <meta name="description" content="Artistic curved living hinge SVG pattern for decorative wood projects." />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f1115; color: #eef1f5; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 32px 20px 60px; }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    .sub { color: #9aa3b2; font-size: 14px; margin: 0 0 24px; }
+    .grid { display: grid; grid-template-columns: 330px 1fr; gap: 20px; }
+    @media (max-width: 780px) { .grid { grid-template-columns: 1fr; } }
+    .card { background: #181b22; border: 1px solid #2a2f3a; border-radius: 12px; padding: 20px; }
+    .unit-toggle { display: flex; background: #0f1115; border: 1px solid #2a2f3a; border-radius: 8px; padding: 3px; margin-bottom: 14px; }
+    .unit-toggle button { flex: 1; padding: 7px 0; border: 0; border-radius: 6px; background: transparent; color: #9aa3b2; font-weight: 700; font-size: 13px; cursor: pointer; }
+    .unit-toggle button.active { background: #38bdf8; color: #05131c; }
+    .section-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+    .section-title { font-size: 12px; font-weight: 700; color: #cbd5e1; text-transform: uppercase; letter-spacing: 0.4px; }
+    .reset-btn { padding: 4px 10px; font-size: 11px; font-weight: 600; border-radius: 6px; border: 1px solid #334155; background: #0f1115; color: #9aa3b2; cursor: pointer; }
+    .reset-btn:hover { color: #eef1f5; border-color: #38bdf8; }
+    label { display: flex; justify-content: space-between; font-size: 12px; color: #9aa3b2; margin: 12px 0 4px; }
+    input[type="number"], select { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #2a2f3a; background: #0f1115; color: #eef1f5; font-size: 14px; }
+    .check-row { display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 13px; color: #cbd5e1; cursor: pointer; }
+    .dl-btn { width: 100%; margin-top: 16px; padding: 12px; border: 0; border-radius: 8px; background: #38bdf8; color: #05131c; font-weight: 700; font-size: 14px; cursor: pointer; }
+    .dl-btn:hover { opacity: 0.9; }
+    .info-box { margin-top: 12px; padding: 10px 12px; border-radius: 8px; background: #0f1115; border: 1px solid #2a2f3a; font-size: 12px; color: #9aa3b2; line-height: 1.5; }
+    .info-box strong { color: #38bdf8; }
+    .preview { background: #fff; border-radius: 10px; padding: 20px; min-height: 380px; display: flex; align-items: center; justify-content: center; overflow: auto; }
+    .preview svg { max-width: 100%; max-height: 460px; height: auto; }
+    .monetize-box { margin-top: 26px; border: 1px solid #2a2f3a; border-radius: 12px; background: #12161f; padding: 18px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Decorative Scroll Living Hinge SVG</h1>
+    <p class="sub">Generate flexible wood and acrylic bending patterns for laser cutting. 100% browser-based — no uploads required.</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="unit-toggle" role="group" aria-label="Measurement Unit">
+          <button type="button" id="btnMm" class="active">mm</button>
+          <button type="button" id="btnIn">in (inch)</button>
+        </div>
+
+        <div class="section-head">
+          <span class="section-title">Hinge Dimensions &amp; Pattern</span>
+          <button type="button" class="reset-btn" id="resetAll">Reset</button>
+        </div>
+
+        <label for="pattern">Pattern Style</label>
+        <select id="pattern">
+          <option value="straight">Straight Slit (Classic)</option>
+          <option value="lattice">Tight Lattice (High Flex)</option>
+          <option value="wave" selected>Wave Slit (Decorative)</option>
+          <option value="doublet">Wide Bridge (Sturdy)</option>
+        </select>
+
+        <label for="width"><span id="lblWidth">Hinge Width (mm)</span></label>
+        <input id="width" type="number" step="any" value="110" min="20" />
+
+        <label for="height"><span id="lblHeight">Hinge Height (mm)</span></label>
+        <input id="height" type="number" step="any" value="90" min="20" />
+
+        <label for="colSpace"><span id="lblCol">Cut Line Spacing (mm)</span></label>
+        <input id="colSpace" type="number" step="any" value="4.2" min="1.5" />
+
+        <label for="segLen"><span id="lblSeg">Segment Length (mm)</span></label>
+        <input id="segLen" type="number" step="any" value="24" min="6" />
+
+        <label for="gap"><span id="lblGap">Bridge / Gap (mm)</span></label>
+        <input id="gap" type="number" step="any" value="3.2" min="1" />
+
+        <label class="check-row"><input id="showBorder" type="checkbox" checked /> Include Outer Cut Border</label>
+
+        <div class="info-box" id="bendInfo">
+          90° Bend Reference (for 3mm plywood):<br />
+          Recommended Hinge Width: <strong>≈ 30 – 45 mm</strong>
+        </div>
+
+        <button class="dl-btn" id="dl">Download Laser SVG</button>
+      </div>
+
+      <div class="card">
+        <div class="preview" id="preview"></div>
+      </div>
+    </div>
+
+    <div style="margin-top:24px;font-size:12px;line-height:1.8;color:#9aa3b2;"><strong>More Living Hinge Patterns:</strong> <a href="/templates/straight-living-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">Straight Living Hinge SVG</a> · <a href="/templates/tight-lattice-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">Tight Lattice Living Hinge SVG</a> · <a href="/templates/wave-living-hinge-pattern.html" style="color:#38bdf8;text-decoration:none;">Wave Living Hinge Pattern SVG Maker</a> · <a href="/templates/wide-bridge-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">Wide Bridge Sturdy Hinge SVG</a> · <a href="/templates/book-cover-living-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">Book Cover Spine Living Hinge SVG</a> · <a href="/templates/round-box-living-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">Round Box Wrap Living Hinge SVG</a> · <a href="/templates/3mm-plywood-hinge-pattern.html" style="color:#38bdf8;text-decoration:none;">3mm Plywood Living Hinge SVG Pattern</a> · <a href="/templates/6mm-mdf-living-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">6mm MDF Living Hinge SVG</a> · <a href="/templates/acrylic-living-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">Bendable Acrylic Living Hinge SVG</a> · <a href="/templates/wallet-spine-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">Wood Wallet Spine Living Hinge SVG</a> · <a href="/templates/lamp-shade-living-hinge.html" style="color:#38bdf8;text-decoration:none;">Lamp Shade Bendable Wood Hinge SVG</a> · <a href="/templates/pencil-box-living-hinge.html" style="color:#38bdf8;text-decoration:none;">Pencil Case Lid Living Hinge SVG</a> · <a href="/templates/wine-box-living-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">Wine Box Wrap Living Hinge SVG</a> · <a href="/templates/bracelet-living-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">Wooden Cuff Bracelet Hinge SVG</a> · <a href="/templates/mini-hinge-test-swatch-svg.html" style="color:#38bdf8;text-decoration:none;">Living Hinge Test Swatch 60x40mm SVG</a> · <a href="/templates/card-holder-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">Business Card Case Hinge SVG</a> · <a href="/templates/journal-spine-wave-hinge.html" style="color:#38bdf8;text-decoration:none;">Laser Cut Journal Spine Wave Hinge SVG</a> · <a href="/templates/corner-wrap-hinge-90-deg.html" style="color:#38bdf8;text-decoration:none;">90-Degree Corner Wrap Hinge SVG</a> · <a href="/templates/decorative-scroll-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">Decorative Scroll Living Hinge SVG</a> · <a href="/templates/clamshell-box-hinge-svg.html" style="color:#38bdf8;text-decoration:none;">Clamshell Box Spine Hinge SVG</a></div>
+    <!-- Future AdSense / Gumroad slot -->
+    <div class="monetize-box">
+      <div style="font-size:15px; font-weight:700; color:#eef1f5; margin-bottom:6px;">
+        Need 30+ Ready-to-Cut Living Hinge Patterns? Or Support This Tool
+      </div>
+      <div style="font-size:13px; color:#9aa3b2; margin-bottom:14px;">
+        Save testing material with proven straight, wave, lattice, and book-cover hinge packs in Adobe Illustrator (.AI) &amp; SVG formats.
+      </div>
+      <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+        <a href="https://kdhorizon20.gumroad.com/l/hinge-pack" target="_blank" rel="noopener"
+           style="display:inline-block; padding:10px 18px; border-radius:8px; background:#ff90e8; color:#111; font-weight:700; font-size:14px; text-decoration:none;">
+          Get 30+ AI &amp; SVG Templates ($3.99) &rarr;
+        </a>
+        <a href="https://paypal.me/kdh8055" target="_blank" rel="noopener"
+           style="display:inline-block; padding:10px 18px; border-radius:8px; background:#0070ba; color:#fff; font-weight:700; font-size:14px; text-decoration:none;">
+          Tip via PayPal &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const MM_PER_IN = 25.4;
+    const MM_TO_PT = 2.83464567;
+    let unit = "mm";
+
+    const patternEl = document.getElementById("pattern");
+    const wEl = document.getElementById("width");
+    const hEl = document.getElementById("height");
+    const colEl = document.getElementById("colSpace");
+    const segEl = document.getElementById("segLen");
+    const gapEl = document.getElementById("gap");
+    const borderEl = document.getElementById("showBorder");
+    const btnMm = document.getElementById("btnMm");
+    const btnIn = document.getElementById("btnIn");
+    const previewEl = document.getElementById("preview");
+
+    const DEFAULTS = {
+      pattern: "straight",
+      wMm: 100, hMm: 60, colMm: 3.5, segMm: 20, gapMm: 3, showBorder: true
+    };
+
+    document.getElementById("resetAll").addEventListener("click", () => {
+      patternEl.value = DEFAULTS.pattern;
+      const factor = unit === "in" ? (1 / MM_PER_IN) : 1;
+      const fmt = v => unit === "in" ? (v * factor).toFixed(2) : v;
+      wEl.value = fmt(DEFAULTS.wMm);
+      hEl.value = fmt(DEFAULTS.hMm);
+      colEl.value = fmt(DEFAULTS.colMm);
+      segEl.value = fmt(DEFAULTS.segMm);
+      gapEl.value = fmt(DEFAULTS.gapMm);
+      borderEl.checked = DEFAULTS.showBorder;
+      render();
+    });
+
+    function setUnit(nextUnit) {
+      if (unit === nextUnit) return;
+      const factor = nextUnit === "in" ? (1 / MM_PER_IN) : MM_PER_IN;
+      [wEl, hEl, colEl, segEl, gapEl].forEach(el => {
+        const val = parseFloat(el.value);
+        if (!isNaN(val)) el.value = (val * factor).toFixed(nextUnit === "in" ? 2 : 1).replace(/\.0$/, "");
+      });
+      unit = nextUnit;
+      btnMm.classList.toggle("active", unit === "mm");
+      btnIn.classList.toggle("active", unit === "in");
+      const u = unit === "in" ? "in" : "mm";
+      document.getElementById("lblWidth").textContent = `Hinge Width (${u})`;
+      document.getElementById("lblHeight").textContent = `Hinge Height (${u})`;
+      document.getElementById("lblCol").textContent = `Cut Line Spacing (${u})`;
+      document.getElementById("lblSeg").textContent = `Segment Length (${u})`;
+      document.getElementById("lblGap").textContent = `Bridge / Gap (${u})`;
+      render();
+    }
+
+    btnMm.addEventListener("click", () => setUnit("mm"));
+    btnIn.addEventListener("click", () => setUnit("in"));
+
+    function toMm(val) {
+      const n = parseFloat(val) || 0;
+      return unit === "in" ? n * MM_PER_IN : n;
+    }
+
+    function buildSVG() {
+      const pattern = patternEl.value;
+      const wMm = Math.max(20, toMm(wEl.value));
+      const hMm = Math.max(20, toMm(hEl.value));
+      let colMm = Math.max(1.5, toMm(colEl.value));
+      let segMm = Math.max(6, toMm(segEl.value));
+      let gapMm = Math.max(1, toMm(gapEl.value));
+
+      if (pattern === "lattice") {
+        colMm = Math.max(1.5, colMm * 0.72);
+        gapMm = Math.max(1, gapMm * 0.85);
+      } else if (pattern === "doublet") {
+        colMm = colMm * 1.25;
+        gapMm = gapMm * 1.3;
+      }
+
+      const w = wMm * MM_TO_PT;
+      const h = hMm * MM_TO_PT;
+      const col = colMm * MM_TO_PT;
+      const seg = segMm * MM_TO_PT;
+      const gap = gapMm * MM_TO_PT;
+      const pad = 4 * MM_TO_PT;
+      const totalW = w + pad * 2;
+      const totalH = h + pad * 2;
+
+      const paths = [];
+      const cols = Math.floor(w / col);
+      const startX = (w - (cols - 1) * col) / 2;
+
+      for (let i = 0; i < cols; i++) {
+        const x = startX + i * col;
+        const isOdd = i % 2 === 1;
+        let y = isOdd ? -(seg / 2) : 0;
+
+        while (y < h) {
+          const y1 = Math.max(0, y);
+          const y2 = Math.min(h, y + seg);
+          if (y2 - y1 > 1.5) {
+            if (pattern === "wave") {
+              const amp = Math.min(col * 0.35, 3.5);
+              const ym = (y1 + y2) / 2;
+              const dir = isOdd ? -1 : 1;
+              paths.push(`M ${x.toFixed(2)} ${y1.toFixed(2)} Q ${(x + amp * dir).toFixed(2)} ${ym.toFixed(2)} ${x.toFixed(2)} ${y2.toFixed(2)}`);
+            } else {
+              paths.push(`M ${x.toFixed(2)} ${y1.toFixed(2)} L ${x.toFixed(2)} ${y2.toFixed(2)}`);
+            }
+          }
+          y += seg + gap;
+        }
+      }
+
+      const borderMarkup = borderEl.checked
+        ? `<rect x="0" y="0" width="${w.toFixed(2)}" height="${h.toFixed(2)}" fill="none" stroke="#ff0000" stroke-width="0.85" />`
+        : "";
+
+      const recMin = Math.round(wMm * 0.3);
+      const recMax = Math.round(wMm * 0.45);
+      document.getElementById("bendInfo").innerHTML =
+        `Tip: Bend perpendicular to the vertical cut lines.<br />Estimated arc for ${Math.round(wMm)}mm hinge: <strong>≈ 90° – 180°</strong> (test on scrap first).`;
+
+      return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalW.toFixed(2)}" height="${totalH.toFixed(2)}" viewBox="0 0 ${totalW.toFixed(2)} ${totalH.toFixed(2)}">
+  <g transform="translate(${pad.toFixed(2)}, ${pad.toFixed(2)})">
+    <g id="OUTER_BORDER">
+      ${borderMarkup}
+    </g>
+    <g id="HINGE_CUTS" fill="none" stroke="#ff0000" stroke-width="0.7">
+      <path d="${paths.join(" ")}" />
+    </g>
+  </g>
+</svg>`;
+    }
+
+    function render() {
+      previewEl.innerHTML = buildSVG();
+    }
+
+    [patternEl, wEl, hEl, colEl, segEl, gapEl, borderEl].forEach(el => el.addEventListener("input", render));
+    render();
+
+    document.getElementById("dl").addEventListener("click", () => {
+      const svg = buildSVG();
+      const blob = new Blob([svg], { type: "image/svg+xml" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `living-hinge-${patternEl.value}-${Math.round(toMm(wEl.value))}x${Math.round(toMm(hEl.value))}mm.svg`;
+      a.click();
+    });
+  </script>
+</body>
+</html>
